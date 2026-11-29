@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f766e">
+  <title>Visual Talk App — Categories</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="bg-orb bg-orb-a" aria-hidden="true"></div>
+<div class="bg-orb bg-orb-b" aria-hidden="true"></div>
+<div class="bg-orb bg-orb-c" aria-hidden="true"></div>
+<div class="app-shell">
+  <header class="topbar">
+    <button class="icon-btn" id="homeBtn" title="Home">⌂</button>
+    <button class="icon-btn" id="allCatsBtn" title="All categories">☰</button>
+    <button class="icon-btn tap-speak-header" id="speakBtn" title="Tap & Speak" aria-label="Tap & Speak">🔊</button>
+    <div class="brand">
+      <img class="brand-logo" src="assets/visual-talk-logo.png" alt="Visual Talk App logo">
+      <div><div class="brand-title">Visual Talk</div>
+      <div class="brand-subtitle" id="pageTitle">Home</div></div>
+    </div>
+    <div class="top-actions">
+      <button class="icon-btn nav-word-btn" id="prevBtn" title="Previous">Previous</button>
+      <button class="icon-btn nav-word-btn" id="nextBtn" title="Next">Next</button>
+    </div>
+  </header>
+
+  <section class="quickbar" aria-label="Quick communication">
+    <button data-quick="I need help">🆘 Help</button>
+    <button data-quick="I am in pain">💗 Pain</button>
+    <button data-quick="I need my caregiver">🧑‍🤝‍🧑 Caregiver</button>
+    <button data-quick="Please speak slowly">🐢 Slowly</button>
+    <button id="favoritesBtn">⭐ Favorites</button>
+    <button id="recentBtn">🕘 Recent</button>
+    <button id="historyBtn">📜 History</button>
+    <button id="searchBtn">🔍 Search</button>
+    <button id="languageBtn">🌐 Language</button>
+    <button id="accessBtn">🔠 Large Text</button>
+  </section>
+
+  <div id="sentenceBar" class="sentence-bar hidden" aria-live="polite" aria-atomic="true">
+    <span class="sentence-bar-icon">🔊</span>
+    <span id="sentenceBarText"></span>
+  </div>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="bottombar" aria-label="Category navigation">
+    <button id="prevBtnBottom" class="bottombar-btn" title="Previous category"><span class="bb-arrow">←</span><span class="bb-label">Previous</span></button>
+    <button id="nextBtnBottom" class="bottombar-btn bottombar-btn-next" title="Next category"><span class="bb-label">Next</span><span class="bb-arrow">→</span></button>
+  </nav>
+
+  <footer class="footer">Touch-friendly • Works offline • Your choices are stored locally on this device</footer>
+</div>
+
+<div id="catDrawer" class="cat-drawer hidden" role="dialog" aria-modal="true" aria-label="All categories">
+  <div class="cat-drawer-head"><strong>☰ Categories</strong><button id="catDrawerClose">✕</button></div>
+  <div id="catDrawerList" class="cat-drawer-list"></div>
+</div>
+<div id="catDrawerOverlay" class="cat-drawer-overlay hidden"></div>
+
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <div class="modal-head"><h2 id="modalTitle">Search</h2><button id="modalClose">✕</button></div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="i18n-extra.js"></script>
+<script src="app-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

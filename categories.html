@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories | Visual Talk App</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .category-card img{width:110px;height:105px;object-fit:contain;align-self:center;display:block;transition:.35s}
+    .category-card:hover img{transform:scale(1.06)}
+    @media(max-width:560px){.category-card img{width:100px;height:95px}}
+  </style>
+</head>
+<body class="categories-page">
+  <header class="navbar">
+    <a class="brand" href="index.html"><img src="assets/images/logo.png" alt="Visual Talk App logo"></a>
+    <nav><a href="categories.html">Home</a></nav>
+    <a class="nav-cta" href="app.html#diet">Categories <span>→</span></a>
+  </header>
+  <div class="quick-tools" aria-label="Quick communication tools">
+    <button class="quick-tool help-tool" data-tool="help">🆘 <span>Help</span></button>
+    <a class="quick-tool pain-tool" >💗 <span>Pain</span></a>
+    <button class="quick-tool caregiver-tool" data-tool="caregiver">🧑‍🤝‍🧑 <span>Caregiver</span></button>
+    <button class="quick-tool slowly-tool" data-tool="slowly">🐢 <span>Slowly</span></button>
+    <button class="quick-tool" data-tool="favorites">⭐ <span>Favorites</span></button>
+    <button class="quick-tool" data-tool="recent">🕘 <span>Recent</span></button>
+    <button class="quick-tool" data-tool="history">📜 <span>History</span></button>
+    <button class="quick-tool" data-tool="search">🔍 <span>Search</span></button>
+    <button class="quick-tool language-tool" data-tool="language">🌐 <span>Language</span></button>
+    <button class="quick-tool access-tool" data-tool="largeText">🔠 <span>Large Text</span></button>
+  </div>
+
+  <main class="category-main">
+    <div class="orb orb-a"></div><div class="orb orb-b"></div><div class="orb orb-c"></div>
+    <div class="category-heading reveal"><div class="section-tag">VISUAL TALK</div><h1>What would you like<br><em>to communicate?</em></h1><p>Choose a category to continue.</p></div>
+    <div class="category-grid">
+      <a href="app.html#diet" class="category-card" style="--card-index:0"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/diet.png" alt="Diet"><strong>Diet</strong><span>Food & drinks</span></a>
+      <a href="app.html#position" class="category-card" style="--card-index:1"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/position-comfort.png" alt="Position & Comfort"><strong>Position & Comfort</strong><span>Comfort needs</span></a>
+      <a href="app.html#range" class="category-card" style="--card-index:2"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/range-of-motion.png" alt="Range of Motion Exercises"><strong>Exercises</strong><span>Range of motion</span></a>
+      <a href="app.html#elimination" class="category-card" style="--card-index:3"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/elimination.png" alt="Elimination"><strong>Elimination</strong><span>Personal needs</span></a>
+      <a href="app.html#hygiene" class="category-card" style="--card-index:4"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/hygiene.png" alt="Hygiene"><strong>Hygiene</strong><span>Personal care</span></a>
+      <a href="app.html#safety" class="category-card" style="--card-index:5"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/safety.png" alt="Safety"><strong>Safety</strong><span>Safety needs</span></a>
+      <a href="app.html#emotions" class="category-card" style="--card-index:6"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/emotions.png" alt="Emotions"><strong>Emotions</strong><span>Feelings</span></a>
+      <a href="app.html#signs" class="category-card" style="--card-index:7"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/signs-symptoms.png" alt="Signs & Symptoms"><strong>Signs & Symptoms</strong><span>How I feel</span></a>
+      <a href="app.html#environment" class="category-card" style="--card-index:8"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/environment.png" alt="Environment"><strong>Environment</strong><span>My surroundings</span></a>
+      <a href="app.html#recreations" class="category-card" style="--card-index:9"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/recreations.png" alt="Recreations"><strong>Recreations</strong><span>Things I enjoy</span></a>
+      <a href="app.html#health" class="category-card" style="--card-index:10"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/health.png" alt="Know About My Health"><strong>Know About My Health</strong><span>Health information</span></a>
+      <a href="app.html#others" class="category-card" style="--card-index:11"><span class="category-favorite" role="button" tabindex="0" aria-label="Add to favourites" title="Add to favourites">☆</span><img src="assets/images/categories/others.png" alt="Others"><strong>Others</strong><span>More options</span></a>
+    </div>
+  </main>
+  
+
+  <footer>© 2026 Visual Talk App</footer>
+  <script src="i18n-extra.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

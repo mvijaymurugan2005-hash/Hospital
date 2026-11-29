@@ -1,0 +1,98 @@
+/* ===== FULL ENGLISH <-> TAMIL SWITCH =====
+   All visible application text switches together. Visual PDF images are kept unchanged. */
+(function(){
+  const TA = {
+    // Main UI / content
+    'Visual Talk App':'விஷுவல் டாக் ஆப்','Visual Talk':'விஷுவல் டாக்','Home':'முகப்பு','About':'எங்களைப் பற்றி','How It Works':'எப்படி செயல்படுகிறது','Categories':'வகைகள்','Get Started':'தொடங்குங்கள்','Back':'பின்','← Back':'← பின்','Explore Visual Talk':'விஷுவல் டாக் பார்க்கவும்','Learn more':'மேலும் அறிய','CARE • CONNECT • COMFORT':'அக்கறை • இணைப்பு • ஆறுதல்',
+    'Communicate':'தொடர்பு கொள்ளுங்கள்','without words.':'வார்த்தைகள் இல்லாமல்.','Visual Talk App makes everyday communication simple through clear, visual choices.':'தெளிவான காட்சி விருப்பங்கள் மூலம் அன்றாட தொடர்பை எளிதாகச் செய்ய விஷுவல் டாக் ஆப் உதவுகிறது.',
+    'ABOUT':'எங்களைப் பற்றி','A gentle way to express what you need.':'உங்களுக்கு தேவையானதை எளிதாக தெரிவிக்கும் மென்மையான வழி.','Visual Talk is designed to make communication feel simple, calm, and comfortable. Instead of searching for words, you can look at familiar pictures, choose what matches your need, and share it clearly.':'விஷுவல் டாக் தொடர்பை எளிமையாகவும் அமைதியாகவும் வசதியாகவும் மாற்றும் வகையில் வடிவமைக்கப்பட்டுள்ளது. வார்த்தைகளைத் தேடுவதற்குப் பதிலாக, பழக்கமான படங்களைப் பார்த்து, உங்கள் தேவைக்கு பொருந்துவதைத் தேர்ந்தெடுத்து தெளிவாக தெரிவிக்கலாம்.',
+    'Easy to understand':'புரிந்துகொள்ள எளிதானது','Clear visual choices help you communicate without having to explain everything in words.':'தெளிவான காட்சி விருப்பங்கள் மூலம் அனைத்தையும் வார்த்தைகளில் விளக்க வேண்டிய அவசியமின்றி தொடர்பு கொள்ளலாம்.','Comfortable to use':'பயன்படுத்த வசதியானது','Choose at your own pace and let the visual option speak for you.':'உங்கள் விருப்பமான வேகத்தில் தேர்ந்தெடுத்து, காட்சி விருப்பம் உங்கள் தேவையை தெரிவிக்கட்டும்.','Made for connection':'இணைப்புக்காக உருவாக்கப்பட்டது','Every selection helps make your need easier for another person to understand.':'நீங்கள் செய்யும் ஒவ்வொரு தேர்வும் உங்கள் தேவையை மற்றொருவர் எளிதாக புரிந்துகொள்ள உதவுகிறது.',
+    'HOW IT WORKS':'எப்படி செயல்படுகிறது','Three simple steps to communicate.':'தொடர்பு கொள்ள மூன்று எளிய படிகள்.','There is no complicated process. Follow the visual path, choose what feels right, and communicate your need with confidence.':'சிக்கலான செயல்முறை எதுவும் இல்லை. காட்சி வழியைப் பின்பற்றி, சரியாகத் தோன்றும் விருப்பத்தைத் தேர்ந்தெடுத்து, உங்கள் தேவையை நம்பிக்கையுடன் தெரிவிக்கவும்.','Choose':'தேர்வு செய்யவும்','Start with a category that matches what you want to say.':'நீங்கள் சொல்ல விரும்புவதற்கு பொருந்தும் வகையை முதலில் தேர்ந்தெடுக்கவும்.','See':'பார்க்கவும்','Explore the visual choices inside the category.':'வகைக்குள் உள்ள காட்சி விருப்பங்களைப் பார்க்கவும்.','Communicate':'தொடர்பு கொள்ளவும்','Tap your choice and let it clearly express your need.':'உங்கள் விருப்பத்தைத் தொட்டு, உங்கள் தேவையை தெளிவாக தெரிவிக்கவும்.',
+    'What would you like':'நீங்கள் என்ன','to communicate?':'தெரிவிக்க விரும்புகிறீர்கள்?','Choose a category to continue.':'தொடர ஒரு வகையைத் தேர்ந்தெடுக்கவும்.','Select an option below to communicate your need.':'உங்கள் தேவையை தெரிவிக்க கீழே உள்ள விருப்பத்தைத் தேர்ந்தெடுக்கவும்.','VISUAL TALK':'விஷுவல் டாக்','YOUR SELECTION':'உங்கள் தேர்வு','Select →':'தேர்வு →','Speak':'🔊 பேசு','Clear':'அழி','© 2026 Visual Talk App':'© 2026 விஷுவல் டாக் ஆப்',
+    'Food & drinks':'உணவு & பானங்கள்','Comfort needs':'வசதி தேவைகள்','Range of motion':'இயக்கப் பயிற்சிகள்','Personal needs':'தனிப்பட்ட தேவைகள்','Personal care':'தனிப்பட்ட பராமரிப்பு','Safety needs':'பாதுகாப்பு தேவைகள்','Feelings':'உணர்வுகள்','How I feel':'நான் எப்படி உணர்கிறேன்','My surroundings':'என் சுற்றுப்புறம்','Things I enjoy':'நான் விரும்பும் விஷயங்கள்','Health information':'உடல்நல தகவல்','More options':'மேலும் விருப்பங்கள்',
+    // Category names
+    'Diet':'உணவு','Position & Comfort':'நிலை & வசதி','Range of Motion Exercises':'இயக்கப் பயிற்சிகள்','Exercises':'பயிற்சிகள்','Elimination':'வெளியேற்றம்','Hygiene':'சுகாதாரம்','Safety':'பாதுகாப்பு','Emotions':'உணர்வுகள்','Signs & Symptoms':'அறிகுறிகள் & உடல் நிலைகள்','Environment':'சுற்றுப்புறம்','Recreations':'பொழுதுபோக்கு','Know About My Health':'என் உடல்நலம் பற்றி அறிய','Others':'மற்றவை','Spiritual':'ஆன்மீகம்',
+    // Quick tools
+    'Help':'உதவி','Pain':'வலி','Caregiver':'பராமரிப்பாளர்','Slowly':'மெதுவாக','Slowly ON':'மெதுவாக இயக்கத்தில்','Favorites':'பிடித்தவை','Favourite Folder':'பிடித்த கோப்புறை','Recent':'சமீபத்தியவை','History':'வரலாறு','Search':'தேடல்','English / தமிழ்':'English / தமிழ்','தமிழ் / English':'தமிழ் / English',
+    // Sentence builder
+    'Sentence Builder':'வாக்கிய அமைப்பு','Tap cards to build a message':'செய்தியை உருவாக்க கார்டுகளைத் தொடவும்','Your sentence will appear here.':'உங்கள் வாக்கியம் இங்கே தோன்றும்.','Tap & Speak':'தொட்டு பேசு','Undo':'பின்செல்','Save':'சேமி',
+    // Category descriptions
+    'Choose a food or feeding related need.':'உணவு அல்லது உணவு வழங்குதல் தொடர்பான தேவையைத் தேர்ந்தெடுக்கவும்.','Choose a position or comfort need.':'உடல் நிலை அல்லது வசதி தேவையைத் தேர்ந்தெடுக்கவும்.','Choose an exercise group from the PDF.':'PDF-ல் உள்ள உடற்பயிற்சி குழுவைத் தேர்ந்தெடுக்கவும்.','Choose a toileting or elimination need.':'கழிப்பறை அல்லது வெளியேற்றம் தொடர்பான தேவையைத் தேர்ந்தெடுக்கவும்.','Choose a personal hygiene or grooming need.':'தனிப்பட்ட சுகாதாரம் அல்லது பராமரிப்பு தேவையைத் தேர்ந்தெடுக்கவும்.','Choose a safety or equipment related need.':'பாதுகாப்பு அல்லது உபகரணம் தொடர்பான தேவையைத் தேர்ந்தெடுக்கவும்.','Choose a symptom, feeling, or pain-related need.':'அறிகுறி, உணர்வு அல்லது வலி தொடர்பான தேவையைத் தேர்ந்தெடுக்கவும்.','Choose how you are feeling.':'நீங்கள் எப்படி உணர்கிறீர்கள் என்பதைத் தேர்ந்தெடுக்கவும்.','Choose something you need around you.':'உங்களைச் சுற்றி தேவையான ஒன்றைத் தேர்ந்தெடுக்கவும்.','Choose something you would like to do or enjoy.':'நீங்கள் செய்ய அல்லது அனுபவிக்க விரும்பும் ஒன்றைத் தேர்ந்தெடுக்கவும்.','Choose a spiritual or faith-related need.':'ஆன்மீகம் அல்லது நம்பிக்கை தொடர்பான தேவையைத் தேர்ந்தெடுக்கவும்.','Choose the health information you want to know.':'நீங்கள் அறிய விரும்பும் உடல்நல தகவலைத் தேர்ந்தெடுக்கவும்.','Choose another way to communicate your need.':'உங்கள் தேவையை தெரிவிக்க மற்றொரு வழியைத் தேர்ந்தெடுக்கவும்.',
+    // Subcategory labels, retained for any older data/view
+    'Drinks & Appetite':'பானங்கள் & பசி','Feeding':'உணவு வழங்குதல்','Feeding Tube':'உணவுக் குழாய்','Bed Position':'படுக்கை நிலை','Pillows & Support':'தலையணைகள் & ஆதரவு','Comfort':'வசதி','Urination & Catheter':'சிறுநீர் & வடிகுழாய்','Bowel':'குடல் இயக்கம்','Personal Care':'தனிப்பட்ட பராமரிப்பு','Face & Mouth':'முகம் & வாய்','Bath & Body':'குளியல் & உடல் பராமரிப்பு','Grooming':'தோற்றப் பராமரிப்பு','Tubes & Lines':'குழாய்கள் & லைன்கள்','Bed Safety':'படுக்கை பாதுகாப்பு','Help & Comfort':'உதவி & வசதி','Pain & Body Symptoms':'வலி & உடல் அறிகுறிகள்','Breathing & Throat':'சுவாசம் & தொண்டை','Thirst & Dry Mouth':'தாகம் & வாய் உலர்வு','Skin Irritation Area':'தோல் எரிச்சல் பகுதி',
+    // All PDF visual options
+    'I want water':'எனக்கு தண்ணீர் வேண்டும்','Restart the feeding':'உணவு வழங்குவதை மீண்டும் தொடங்கவும்','I need ice chips':'எனக்கு ஐஸ் துண்டுகள் வேண்டும்','I have heartburn':'எனக்கு நெஞ்செரிச்சல் உள்ளது','I have no appetite':'எனக்கு பசி இல்லை','Feeding is going too slowly':'உணவு வழங்குவது மிகவும் மெதுவாக உள்ளது','I feel full':'எனக்கு வயிறு நிறைந்துள்ளது','I am thirsty':'எனக்கு தாகமாக உள்ளது','I am hungry':'எனக்கு பசிக்கிறது','Can I eat?':'நான் சாப்பிடலாமா?','Can I drink water?':'நான் தண்ணீர் குடிக்கலாமா?','I want juice':'எனக்கு ஜூஸ் வேண்டும்','Feeding is going too fast':'உணவு வழங்குவது மிகவும் வேகமாக உள்ளது','Stop the feeding':'உணவு வழங்குவதை நிறுத்தவும்','My feeding tube is leaking':'என் உணவுக் குழாயில் கசிவு உள்ளது','Check my feeding tube':'என் உணவுக் குழாயைச் சரிபார்க்கவும்','My feeding tube is blocked':'என் உணவுக் குழாய் அடைந்துள்ளது','My feeding tube hurts':'என் உணவுக் குழாய் வலிக்கிறது','I feel hungry after feeding':'உணவு வழங்கிய பிறகும் எனக்கு பசிக்கிறது','My stomach feels bloated':'என் வயிறு உப்புசமாக உள்ளது',
+    'Reposition':'என் நிலையை மாற்றவும்','Move head of bed down':'படுக்கையின் தலைப்பகுதியை கீழே இறக்கவும்','Turn right':'வலப்புறம் திருப்பவும்','Move head of bed up':'படுக்கையின் தலைப்பகுதியை மேலே உயர்த்தவும்','Turn me left':'என்னை இடப்புறம் திருப்பவும்','Sit up':'உட்கார வைக்கவும்','Lie down':'படுத்துக்கொள்ளவும்','Pillow':'தலையணை','Knee Pillow':'முழங்கால் தலையணை','Sandbag':'மணல் பை','Backrest':'முதுகு ஆதரவு','Footdrop':'பாத ஆதரவு','Eye Mask':'கண் மூடி','Extra Blanket':'கூடுதல் போர்வை','Cover Blanket':'போர்வையால் மூடவும்','Remove blanket':'போர்வையை அகற்றவும்','I feel sleepy':'எனக்கு தூக்கம் வருகிறது',
+    'Lower Extremities':'கீழ் உறுப்புகள்','Upper Extremities':'மேல் உறுப்புகள்','Head / Neck':'தலை / கழுத்து',
+    'I need to urinate':'எனக்கு சிறுநீர் கழிக்க வேண்டும்','Constipation':'மலச்சிக்கல்','My catheter is leaking':'என் வடிகுழாயில் கசிவு உள்ளது','Change my bedsheet':'என் படுக்கை விரிப்பை மாற்றவும்','I feel bloated':'எனக்கு வயிறு உப்புசமாக உள்ளது','Diarrhea':'வயிற்றுப்போக்கு','Change my diaper':'என் டயப்பரை மாற்றவும்','Clean me':'என்னை சுத்தம் செய்யவும்','Wipe me':'என்னைத் துடைக்கவும்','My catheter is blocked':'என் வடிகுழாய் அடைந்துள்ளது','I need to pass stool':'எனக்கு மலம் கழிக்க வேண்டும்','Empty my urine bag':'என் சிறுநீர் பையை காலி செய்யவும்','Check my catheter':'என் வடிகுழாயைச் சரிபார்க்கவும்','My catheter hurts':'என் வடிகுழாய் வலிக்கிறது',
+    'Apply moisturizer':'மாய்ஸ்சரைசர் தடவவும்','Wash my face':'என் முகத்தை கழுவவும்','Suction my mouth':'என் வாயை சக்‌ஷன் செய்யவும்','My mouth is dry':'என் வாய் உலர்ந்துள்ளது','Moisten my mouth':'என் வாயை ஈரமாக்கவும்','Sponge bath please':'ஸ்பாஞ்ச் குளியல் செய்யவும்','Clean my eyes':'என் கண்களை சுத்தம் செய்யவும்','Brush my teeth':'என் பற்களைத் துலக்கவும்','Clean my mouth':'என் வாயை சுத்தம் செய்யவும்','Apply lip balm':'லிப் பாம் தடவவும்','Wash my hands':'என் கைகளை கழுவவும்','Change my gown':'என் கவுனை மாற்றவும்','Comb my hair':'என் தலைமுடியை சீவவும்',
+    'My ventilator tube feels loose':'என் வென்டிலேட்டர் குழாய் தளர்வாக உள்ளது','Raise side rails':'படுக்கையின் பக்கக் கம்பிகளை உயர்த்தவும்','Lock the bed':'படுக்கையை பூட்டவும்','Check IV line':'IV லைனைச் சரிபார்க்கவும்','IV came out':'IV வெளியே வந்துவிட்டது','I need help now':'எனக்கு இப்போது உதவி வேண்டும்','My tube is pulling':'என் குழாய் இழுக்கப்படுகிறது','My oxygen tube is loose':'என் ஆக்சிஜன் குழாய் தளர்வாக உள்ளது','Tracheostomy tube coming out':'டிராக்கியோஸ்டமி குழாய் வெளியே வருகிறது',
+    'I feel weak':'எனக்கு பலவீனமாக உள்ளது','I feel cold':'எனக்கு குளிராக உள்ளது','I have pain':'எனக்கு வலி உள்ளது','Headache':'தலைவலி','My skin is itchy':'என் தோல் அரிக்கிறது','I am choking':'எனக்கு மூச்சுத் திணறுகிறது','I am coughing':'எனக்கு இருமல் வருகிறது','I am dizzy':'எனக்கு தலைசுற்றுகிறது','I have a fever':'எனக்கு காய்ச்சல் உள்ளது','Difficult in breathing':'சுவாசிக்க சிரமமாக உள்ளது','Sweating':'வியர்க்கிறது','I feel uncomfortable':'எனக்கு அசௌகரியமாக உள்ளது','I cannot sleep':'என்னால் தூங்க முடியவில்லை','I feel nauseated':'எனக்கு குமட்டல் உள்ளது','I need to vomit':'எனக்கு வாந்தி வர வேண்டும்','Muscle cramp':'தசைப்பிடிப்பு','Pain / Feeling Scale':'வலி / உணர்வு அளவுகோல்','Select the area where the skin irritation is located':'தோல் எரிச்சல் உள்ள பகுதியைத் தேர்ந்தெடுக்கவும்',
+    'Good / I\'m OK / Happy':'நன்றாக இருக்கிறேன் / நான் சரியாக இருக்கிறேன் / மகிழ்ச்சி','Worried':'கவலையாக உள்ளது','Afraid':'பயமாக உள்ளது','Scared':'பயமாக உள்ளது','Lonely':'தனிமையாக உள்ளது','Bored':'சலிப்பாக உள்ளது','Anxious':'பதற்றமாக உள்ளது','Sad':'சோகமாக உள்ளது','Happy':'மகிழ்ச்சியாக உள்ளது','Angry':'கோபமாக உள்ளது','Hold My Hand':'என் கையைப் பிடிக்கவும்','Comfort Me':'என்னை ஆறுதல்படுத்தவும்',
+    'Call family':'குடும்பத்தினரை அழைக்கவும்','I can\'t sleep':'என்னால் தூங்க முடியவில்லை','Open curtain':'திரையைத் திறக்கவும்','I can\'t hear':'என்னால் கேட்க முடியவில்லை','Light on':'விளக்கை ஏற்றவும்','Quiet please':'தயவு செய்து அமைதியாக இருக்கவும்','Too noisy':'மிகவும் சத்தமாக உள்ளது','Light off':'விளக்கை அணைக்கவும்','Too hot':'மிகவும் சூடாக உள்ளது','Too cold':'மிகவும் குளிராக உள்ளது','Privacy':'தனியுரிமை','Switch off Fan':'விசிறியை அணைக்கவும்','Switch on Fan':'விசிறியை இயக்கவும்','Speak slowly':'மெதுவாக பேசவும்','Close curtain':'திரையை மூடவும்','Open door':'கதவைத் திறக்கவும்','Close door':'கதவை மூடவும்',
+    'I want to sleep':'எனக்கு தூங்க வேண்டும்','I want to read':'எனக்கு படிக்க வேண்டும்','I want TV':'எனக்கு டிவி வேண்டும்','I want my phone':'என் தொலைபேசி வேண்டும்','Video call my family':'என் குடும்பத்தினருடன் வீடியோ அழைப்பு செய்யவும்','Talk with me':'என்னுடன் பேசுங்கள்','Stay with me':'என்னுடன் இருங்கள்','I want music':'எனக்கு இசை வேண்டும்','Bring my glasses':'என் கண்ணாடியை கொண்டு வாருங்கள்','Bring newspaper':'செய்தித்தாளை கொண்டு வாருங்கள்','I want to rest':'எனக்கு ஓய்வு வேண்டும்','Tell me the time':'நேரத்தைச் சொல்லுங்கள்','Tell me today\'s date':'இன்றைய தேதியைச் சொல்லுங்கள்','Show me outside':'வெளியே இருப்பதை காட்டுங்கள்','I am bored':'எனக்கு சலிப்பாக உள்ளது','Play my songs':'என் பாடல்களை இயக்கவும்',
+    'I want to recite Quran':'எனக்கு குர்ஆன் ஓத வேண்டும்','I want comfort (spiritual)':'எனக்கு ஆன்மீக ஆறுதல் வேண்டும்','I want to pray':'எனக்கு பிரார்த்தனை செய்ய வேண்டும்','Chant Om':'ஓம் ஜபிக்க வேண்டும்','I want my prayer beads':'என் ஜெபமாலையை வேண்டும்','I want to pray (to God)':'கடவுளிடம் பிரார்த்தனை செய்ய வேண்டும்','I want to meditate':'எனக்கு தியானம் செய்ய வேண்டும்','I want to read Holy book':'எனக்கு புனித நூலை படிக்க வேண்டும்','Read Holy Book by the Nurse':'செவிலியர் புனித நூலை வாசிக்க வேண்டும்','Call priest':'பாதிரியாரை அழைக்கவும்',
+    'What is my condition?':'என் உடல்நிலை என்ன?','Can you explain my treatment?':'என் சிகிச்சையை விளக்க முடியுமா?','Am I safe?':'நான் பாதுகாப்பாக இருக்கிறேனா?','What do my test results show?':'என் பரிசோதனை முடிவுகள் என்ன காட்டுகின்றன?','When can I go home?':'நான் எப்போது வீட்டிற்கு செல்லலாம்?','Am I getting better?':'நான் குணமடைந்து வருகிறேனா?','What happened to me?':'எனக்கு என்ன நடந்தது?','What medicines am I receiving?':'நான் எந்த மருந்துகளைப் பெறுகிறேன்?','Has the doctor seen me today?':'மருத்துவர் இன்று என்னைப் பார்த்தாரா?','Can my family get an update?':'என் குடும்பத்தினருக்கு தகவல் தெரிவிக்க முடியுமா?','When will I have my next test or X-ray?':'எனது அடுத்த பரிசோதனை அல்லது எக்ஸ்-ரே எப்போது?','Why do I have so many tubes and wires?':'எனக்கு ஏன் இத்தனை குழாய்கள் மற்றும் கம்பிகள் உள்ளன?','When will the breathing tube be removed?':'சுவாசக் குழாய் எப்போது அகற்றப்படும்?','How long will I need the ventilator?':'எனக்கு எவ்வளவு காலம் வென்டிலேட்டர் தேவைப்படும்?','When can I leave the ICU?':'நான் எப்போது ICU-வை விட்டு செல்லலாம்?','I understand.':'எனக்கு புரிகிறது.','I don\'t understand.':'எனக்கு புரியவில்லை.','Please explain again.':'தயவு செய்து மீண்டும் விளக்கவும்.','When will I be shifted to a ward?':'நான் எப்போது வார்டுக்கு மாற்றப்படுவேன்?','What is my prognosis?':'எனது எதிர்பார்க்கப்படும் உடல்நிலை நிலை என்ன?','ICU Patient - Doubts & Queries':'ICU நோயாளி - சந்தேகங்கள் & கேள்விகள்','Need Pen and Paper':'பேனா மற்றும் காகிதம் வேண்டும்',
+    // Modal/status messages
+    'Nothing here yet.':'இங்கே இன்னும் எதுவும் இல்லை.','Favourite saved':'பிடித்தது சேமிக்கப்பட்டது','Your sentence has been saved to Favourite Folder.':'உங்கள் வாக்கியம் பிடித்த கோப்புறையில் சேமிக்கப்பட்டது.','Speech is not supported in this browser.':'இந்த உலாவியில் பேச்சு வசதி ஆதரிக்கப்படவில்லை.','No matching visual choices found.':'பொருந்தும் காட்சி விருப்பங்கள் எதுவும் கிடைக்கவில்லை.','Search a need or category...':'தேவை அல்லது வகையைத் தேடவும்...','English language selected.':'ஆங்கில மொழி தேர்ந்தெடுக்கப்பட்டுள்ளது.','தமிழ் மொழி தேர்ந்தெடுக்கப்பட்டுள்ளது. தலைப்புகள், பொத்தான்கள் மற்றும் வகை பெயர்கள் தமிழில் காட்டப்படும்.':'தமிழ் மொழி தேர்ந்தெடுக்கப்பட்டுள்ளது. அனைத்து பயன்பாட்டு உள்ளடக்கமும் தமிழில் காட்டப்படும்.',
+    'Use this quick view to support the person communicating. Listen to the spoken message, confirm the selection, and give the requested assistance.':'தொடர்பு கொள்ளும் நபருக்கு உதவ இந்த விரைவுப் பார்வையைப் பயன்படுத்தவும். பேசப்படும் செய்தியைக் கேட்டு, தேர்வை உறுதிப்படுத்தி, தேவையான உதவியை வழங்கவும்.',
+    'Choose a category, open an inside category, then tap a visual card. Your selected cards can be combined in Sentence Builder and spoken aloud.':'ஒரு வகையைத் தேர்ந்தெடுத்து, அதற்குள் சென்று, பின்னர் காட்சி கார்டைத் தொடவும். தேர்ந்தெடுத்த கார்டுகளை வாக்கிய அமைப்பில் சேர்த்து சத்தமாகப் பேசலாம்.'
+  };
+
+  function tr(s){ return document.documentElement.lang==='ta' ? (TA[s] || s) : s; }
+  window.VisualTalkFullTranslate = {TA,tr};
+
+  function translateNodeText(root){
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    const nodes=[]; let n;
+    while(n=walker.nextNode()) nodes.push(n);
+    nodes.forEach(node=>{
+      if(!node.nodeValue.trim()) return;
+      const parent=node.parentElement;
+      if(parent && ['SCRIPT','STYLE'].includes(parent.tagName)) return;
+      const raw=node.nodeValue;
+      const trimmed=raw.trim();
+      if(TA[trimmed]) node.nodeValue=raw.replace(trimmed,TA[trimmed]);
+    });
+  }
+
+  function applyFull(){
+    const ta=document.documentElement.lang==='ta';
+    document.body.classList.toggle('lang-ta',ta);
+    // Static HTML text
+    translateNodeText(document.body);
+    // Preserve canonical English in data-en for dynamic elements.
+    document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=ta?tr(el.dataset.en):el.dataset.en;});
+    // Categories and options generated dynamically.
+    document.querySelectorAll('.category-card strong,.choice-text').forEach(el=>{
+      const en=el.dataset.en||el.textContent.trim(); el.dataset.en=en; el.textContent=ta?tr(en):en;
+    });
+    document.querySelectorAll('.category-card span').forEach(el=>{
+      const en=el.dataset.en||el.textContent.trim(); el.dataset.en=en; el.textContent=ta?tr(en):en;
+    });
+    const title=document.getElementById('title');
+    if(title){const en=title.dataset.en||title.textContent.trim();title.dataset.en=en;title.textContent=ta?tr(en):en;}
+    const desc=document.getElementById('categoryDescription');
+    if(desc){const en=desc.dataset.en||desc.textContent.trim();desc.dataset.en=en;desc.textContent=ta?tr(en):en;}
+    document.querySelectorAll('.select-label').forEach(el=>el.textContent=tr('Select →'));
+    const sel=document.querySelector('.selected-content small'); if(sel)sel.textContent=tr('YOUR SELECTION');
+    const sb=document.querySelector('.builder-head strong'); if(sb){const en='🛠️ Sentence Builder';sb.textContent=ta?'🛠️ '+tr('Sentence Builder'):'🛠️ Sentence Builder';}
+    const hint=document.querySelector('.builder-head span'); if(hint)hint.textContent=tr('Tap cards to build a message');
+    const empty=document.getElementById('sentenceText'); if(empty && !empty.classList.contains('has-text'))empty.textContent=tr('Your sentence will appear here.');
+    const ids={tapSpeak:'Tap & Speak',undoSentence:'Undo',clearSentence:'Clear',saveSentence:'Save'};
+    Object.entries(ids).forEach(([id,k])=>{const e=document.getElementById(id);if(e){const s=e.querySelector('span');if(s)s.textContent=tr(k);}});
+    const lang=document.querySelector('.language-tool span'); if(lang)lang.textContent='Language';
+  }
+
+  // Keep canonical English in localStorage-backed sentence/history/favorites.
+  window.vtTranslateText = tr;
+  window.vtTamilMap = TA;
+  window.vtApplyFullTranslation = applyFull;
+
+  const oldSetLanguage=window.setLanguage;
+  window.setLanguage=function(lang){document.documentElement.lang=lang;localStorage.setItem('vt_language',lang);applyFull();};
+  const saved=localStorage.getItem('vt_language');
+  if(saved==='ta'||saved==='en') document.documentElement.lang=saved;
+  document.addEventListener('DOMContentLoaded',applyFull);
+  applyFull();
+})();

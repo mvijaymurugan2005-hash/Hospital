@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visual Talk</title>
+<script>
+(function(){
+  var map={'diet':'diet','position & comfort':'position','range of motion exercise':'range','range of motion exercises':'range','exercises':'range','elimination':'elimination','hygiene':'hygiene','safety':'safety','emotions':'emotions','signs & symptoms':'signs','environment':'environment','recreations':'recreations','spiritual':'spiritual','know about my health':'health','others':'others'};
+  var p=new URLSearchParams(location.search);
+  var n=(p.get('name')||p.get('category')||'').toLowerCase().trim();
+  location.replace(map[n]?'app.html#'+map[n]:'categories.html');
+})();
+</script></head>
+<body><p><a href="categories.html">Continue to categories</a></p></body></html>
