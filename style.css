@@ -835,26 +835,31 @@ body.categories-page .navbar.is-scrolled + .quick-tools{top:58px}
 /* First screen: logo + Get Started only */
 .logo-only-body{
   min-height:100vh;
-  overflow:hidden;
+  min-height:100dvh;
+  overflow-x:hidden;
+  overflow-y:auto;
   background:
     radial-gradient(circle at 20% 15%,rgba(0,168,168,.13),transparent 30%),
     radial-gradient(circle at 82% 20%,rgba(29,93,226,.10),transparent 28%),
     linear-gradient(135deg,#f8fcff 0%,#ffffff 52%,#f8fbff 100%);
 }
-.logo-only-body main{min-height:100vh}
+.logo-only-body main{min-height:100vh;min-height:100dvh}
 .hero-logo-solo{
   min-height:100vh !important;
-  padding:24px !important;
+  min-height:100dvh !important;
+  padding:clamp(16px,3vh,28px) !important;
   flex-direction:column;
   justify-content:center;
   align-items:center;
-  gap:30px;
+  gap:clamp(16px,3vh,28px);
 }
 .hero-logo-solo .hero-logo-big{
-  width:min(68vw,600px) !important;
-  height:min(68vw,600px) !important;
-  max-width:600px;
-  max-height:600px;
+  width:min(68vw,56vh,460px) !important;
+  height:min(68vw,56vh,460px) !important;
+  width:min(68vw,56dvh,460px) !important;
+  height:min(68vw,56dvh,460px) !important;
+  max-width:460px;
+  max-height:460px;
 }
 .hero-logo-solo .hero-logo-big img{
   width:88%;
@@ -898,12 +903,12 @@ body.categories-page .navbar.is-scrolled + .quick-tools{top:58px}
   .category-card{padding:10px 8px 12px}
   .category-card img{height:230px !important;flex-basis:230px}
   .category-card strong{font-size:.95rem;min-height:3em}
-  .hero-logo-solo .hero-logo-big{width:min(82vw,480px) !important;height:min(82vw,480px) !important}
+  .hero-logo-solo .hero-logo-big{width:min(78vw,54vh,420px) !important;height:min(78vw,54vh,420px) !important}
 }
 @media(max-width:430px){
   .category-grid{grid-template-columns:1fr !important}
   .category-card img{height:300px !important;flex-basis:300px}
-  .hero-logo-solo .hero-logo-big{width:82vw !important;height:82vw !important}
+  .hero-logo-solo .hero-logo-big{width:min(78vw,52vh,340px) !important;height:min(78vw,52vh,340px) !important}
   .hero-logo-solo .get-started-btn{min-width:200px;min-height:56px}
 }
 
